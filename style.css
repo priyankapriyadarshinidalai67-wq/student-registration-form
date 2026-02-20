@@ -1,0 +1,40 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+}
+.container{
+    width: 400px;
+    background-color: white;
+    padding: 20px;
+    margin: 50pxauto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 0px gray;
+}
+h1{
+    text-align: center;
+}
+label{
+    font-weight: bold;
+}
+input,select,textarea{
+    width:100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+input[type="submit"]{
+    background-color: green;
+    color: white;
+    border:none;
+    cursor: pointer;
+}
+input[type="reset"]{
+    background-color: red;
+    color: white;
+    border:none;
+    cursor: pointer;
+}
+input:hover{
+    opacity: 0.8;
+}
+
